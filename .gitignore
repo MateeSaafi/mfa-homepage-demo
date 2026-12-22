@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+.vercel/
+work/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+*.log
+.DS_Store
+Thumbs.db
+.agents/
+.codex/
+.impeccable/
+
+# Local snapshot processing
+/prepare.mjs
+/extract.py
+/content/country-codes.json
+/content/services.json

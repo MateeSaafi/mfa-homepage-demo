@@ -1,0 +1,262 @@
+{
+  "site": "https://mfa.gov.af/en/",
+  "links": {
+    "country": {
+      "url": "#",
+      "text": "Afghanistan"
+    },
+    "background": {
+      "url": "https://mfa.gov.af/en/page/55846/",
+      "text": "Background"
+    },
+    "state": {
+      "url": "https://mfa.gov.af/en/page/56049/",
+      "text": "Islamic Emirate of Afghanistan"
+    },
+    "policy": {
+      "url": "https://mfa.gov.af/en/page/56131/",
+      "text": "Foreign Policy"
+    },
+    "emblem": {
+      "url": "https://mfa.gov.af/en/flag-and-symbol/",
+      "text": "Flag and Emblem"
+    },
+    "invest": {
+      "url": "https://mfa.gov.af/en/page/59087/",
+      "text": "Investment in Afghanistan"
+    },
+    "holiday": {
+      "url": "https://mfa.gov.af/en/page/26289/",
+      "text": "Public Holidays"
+    },
+    "ministry": {
+      "url": "#",
+      "text": "The Ministry"
+    },
+    "history": {
+      "url": "https://mfa.gov.af/en/page/33204/",
+      "text": "History & Background"
+    },
+    "minister": {
+      "url": "https://mfa.gov.af/en/page/30133/",
+      "text": "Foreign Minister"
+    },
+    "political": {
+      "url": "https://mfa.gov.af/en/page/30159/",
+      "text": "DFM for Political Affairs"
+    },
+    "finance": {
+      "url": "https://mfa.gov.af/en/page/29854/",
+      "text": "DFM for Finance and Admin"
+    },
+    "missions": {
+      "url": "https://mfa.gov.af/en/page/27115/",
+      "text": "Afghanistan’s Foreign Missions"
+    },
+    "structure": {
+      "url": "https://mfa.gov.af/en/page/30168/",
+      "text": "Organizational Structure"
+    },
+    "media": {
+      "url": "#",
+      "text": "Spokesperson’s Office"
+    },
+    "news": {
+      "url": "https://mfa.gov.af/en/page/27206/",
+      "text": "News"
+    },
+    "statements": {
+      "url": "https://mfa.gov.af/en/page/27211/",
+      "text": "Statements"
+    },
+    "remarks": {
+      "url": "https://mfa.gov.af/en/page/27213/",
+      "text": "Spokesperson’s Remarks"
+    },
+    "photos": {
+      "url": "https://mfa.gov.af/en/page/44107/",
+      "text": "Photo Gallery"
+    },
+    "videos": {
+      "url": "https://mfa.gov.af/en/page/27172/",
+      "text": "Video Gallery"
+    },
+    "magazine": {
+      "url": "https://mfa.gov.af/en/page/27367/",
+      "text": "Storai Magazine"
+    },
+    "accredit": {
+      "url": "https://mfa.gov.af/en/page/36601/",
+      "text": "Foreign Media Accreditation"
+    },
+    "contact": {
+      "url": "https://mfa.gov.af/en/page/9869/",
+      "text": "Contact"
+    },
+    "info": {
+      "url": "https://mfa.gov.af/en/page/27292/",
+      "text": "Access to Information"
+    }
+  },
+  "missions": [
+    {
+      "url": "https://mfa.gov.af/en/azerbaijan",
+      "text": "Azerbaijan",
+      "code": "az"
+    },
+    {
+      "url": "https://mfa.gov.af/en/bangladish/",
+      "text": "Bangladesh",
+      "code": "bd"
+    },
+    {
+      "url": "https://mfa.gov.af/en/china",
+      "text": "China",
+      "code": "cn"
+    },
+    {
+      "url": "https://mfa.gov.af/en/egypt",
+      "text": "Egypt",
+      "code": "eg"
+    },
+    {
+      "url": "https://mfa.gov.af/en/india",
+      "text": "India",
+      "code": "in"
+    },
+    {
+      "url": "https://mfa.gov.af/en/indonesia",
+      "text": "Indonesia",
+      "code": "id"
+    },
+    {
+      "url": "https://mfa.gov.af/en/iran",
+      "text": "Iran",
+      "code": "ir"
+    },
+    {
+      "url": "https://mfa.gov.af/en/iraq",
+      "text": "Iraq",
+      "code": "iq"
+    },
+    {
+      "url": "https://mfa.gov.af/en/kazakhstan",
+      "text": "Kazakhstan",
+      "code": "kz"
+    },
+    {
+      "url": "https://mfa.gov.af/en/page/31626",
+      "text": "Kuwait",
+      "code": "kw"
+    },
+    {
+      "url": "https://mfa.gov.af/en/kyrgyzstan",
+      "text": "Kyrgyzstan",
+      "code": "kg"
+    },
+    {
+      "url": "https://mfa.gov.af/en/page/31639/",
+      "text": "Malaysia",
+      "code": "my"
+    },
+    {
+      "url": "https://mfa.gov.af/en/oman",
+      "text": "Oman",
+      "code": "om"
+    },
+    {
+      "url": "https://mfa.gov.af/en/pakistan",
+      "text": "Pakistan",
+      "code": "pk"
+    },
+    {
+      "url": "https://mfa.gov.af/en/qatar",
+      "text": "Qatar",
+      "code": "qa"
+    },
+    {
+      "url": "https://mfa.gov.af/en/russia",
+      "text": "Russia",
+      "code": "ru"
+    },
+    {
+      "url": "https://mfa.gov.af/en/page/47468/",
+      "text": "Saudi Arabia",
+      "code": "sa"
+    },
+    {
+      "url": "https://mfa.gov.af/en/turkministan",
+      "text": "Turkmenistan",
+      "code": "tm"
+    },
+    {
+      "url": "https://mfa.gov.af/en/page/47527/",
+      "text": "Türkiye",
+      "code": "tr"
+    },
+    {
+      "url": "https://mfa.gov.af/en/uae",
+      "text": "United Arab Emirates",
+      "code": "ae"
+    },
+    {
+      "url": "https://mfa.gov.af/en/uzbekistan",
+      "text": "Uzbekistan",
+      "code": "uz"
+    },
+    {
+      "url": "https://mfa.gov.af/en/bulgaria",
+      "text": "Bulgaria",
+      "code": "bg"
+    },
+    {
+      "url": "https://mfa.gov.af/en/czech-country",
+      "text": "Czechia",
+      "code": "cz"
+    },
+    {
+      "url": "https://mfa.gov.af/en/germany",
+      "text": "Germany",
+      "code": "de"
+    },
+    {
+      "url": "https://mfa.gov.af/en/netherland",
+      "text": "Netherlands",
+      "code": "nl"
+    },
+    {
+      "url": "https://mfa.gov.af/en/norway-embassy",
+      "text": "Norway",
+      "code": "no"
+    }
+  ],
+  "stories": [
+    {
+      "url": "https://mfa.gov.af/en/60643/",
+      "text": "Qatari Ambassador Calls on Foreign Minister"
+    },
+    {
+      "url": "https://mfa.gov.af/en/60585/",
+      "text": "Foreign Minister Holds Telecon with UN Under-Secretary-General"
+    },
+    {
+      "url": "https://mfa.gov.af/en/60376/",
+      "text": "Foreign Minister Meets Omani Counterpart on the Sidelines of ECO Summit"
+    }
+  ],
+  "statements": [
+    {
+      "url": "https://mfa.gov.af/en/61302/",
+      "text": "Spokesman's Remarks Regarding the Earthquake Casualties in China"
+    },
+    {
+      "url": "https://mfa.gov.af/en/60479/",
+      "text": "Spokesman’s Remarks Regarding the Claims by the Chief Minister of Balochistan about the Reko Diq Attack"
+    },
+    {
+      "url": "https://mfa.gov.af/en/55922/",
+      "text": "MoFA Spokesman’s Remarks Regarding the Potential Transfer of Afghan Refugees to a Third Country"
+    }
+  ],
+  "map": "https://maps.app.goo.gl/iYqLRHDU4NF6Gh1J6"
+}

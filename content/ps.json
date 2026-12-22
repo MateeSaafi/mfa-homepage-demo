@@ -1,0 +1,262 @@
+{
+  "site": "https://mfa.gov.af/",
+  "links": {
+    "country": {
+      "url": "#",
+      "text": "افغانستان"
+    },
+    "background": {
+      "url": "https://mfa.gov.af/page/55723/",
+      "text": "شالید"
+    },
+    "state": {
+      "url": "https://mfa.gov.af/page/55725/",
+      "text": "د افغانستان اسلامي امارت"
+    },
+    "policy": {
+      "url": "https://mfa.gov.af/بهرنی-سیاست/",
+      "text": "بهرنی سیاست"
+    },
+    "emblem": {
+      "url": "https://mfa.gov.af/page/56543/",
+      "text": "بیرغ او نښان"
+    },
+    "invest": {
+      "url": "https://mfa.gov.af/page/58853/",
+      "text": "په افغانستان کې پانګونه"
+    },
+    "holiday": {
+      "url": "https://mfa.gov.af/page/20492/",
+      "text": "عمومي رخصتۍ"
+    },
+    "ministry": {
+      "url": "#",
+      "text": "د بهرنیو چارو وزارت"
+    },
+    "history": {
+      "url": "https://mfa.gov.af/page/32266/",
+      "text": "تاریخ او جوړښت"
+    },
+    "minister": {
+      "url": "https://mfa.gov.af/page/5846/",
+      "text": "د بهرنیو چارو وزیر"
+    },
+    "political": {
+      "url": "https://mfa.gov.af/page/36917/",
+      "text": "سیاسي معین"
+    },
+    "finance": {
+      "url": "https://mfa.gov.af/page/23325",
+      "text": "مالي او اداري معین"
+    },
+    "missions": {
+      "url": "https://mfa.gov.af/د-افغانستان-بهرنۍ-استازولۍ",
+      "text": "د افغانستان بهرنۍ استازولۍ"
+    },
+    "structure": {
+      "url": "https://mfa.gov.af/organisational-framework-p",
+      "text": "د وزارت اداري جوړښت"
+    },
+    "media": {
+      "url": "#",
+      "text": "ویاند دفتر"
+    },
+    "news": {
+      "url": "https://mfa.gov.af/وروستي-خبرونه",
+      "text": "خبرونه"
+    },
+    "statements": {
+      "url": "https://mfa.gov.af/مطبوعاتي-اعلامیې",
+      "text": "اعلاميې"
+    },
+    "remarks": {
+      "url": "https://mfa.gov.af/د-ویاند-څرگندونې-او-خبري-ناستې",
+      "text": "د ویاند څرگندونې"
+    },
+    "photos": {
+      "url": "https://mfa.gov.af/انځورونه",
+      "text": "انځورونه"
+    },
+    "videos": {
+      "url": "https://mfa.gov.af/ویډیو-گانې",
+      "text": "ویډیوگانې"
+    },
+    "magazine": {
+      "url": "https://mfa.gov.af/ستوری-مجله",
+      "text": "ستوری مجله"
+    },
+    "accredit": {
+      "url": "https://mfa.gov.af/د-رسنیز-فعالیت-اجازه-لیک-غوښتنه",
+      "text": "بهرنۍ رسنۍ او رسنیز اجازه لیک"
+    },
+    "contact": {
+      "url": "https://mfa.gov.af/contact-ps",
+      "text": "اړیکه"
+    },
+    "info": {
+      "url": "https://mfa.gov.af/access-info-ps",
+      "text": "معلوماتو ته لاسرسی"
+    }
+  },
+  "missions": [
+    {
+      "url": "https://mfa.gov.af/اذربایجان",
+      "text": "اذربایجان",
+      "code": "az"
+    },
+    {
+      "url": "https://mfa.gov.af/ازبکستان",
+      "text": "ازبیکستان",
+      "code": "uz"
+    },
+    {
+      "url": "https://mfa.gov.af/اندونیزیا",
+      "text": "اندونيزيا",
+      "code": "id"
+    },
+    {
+      "url": "https://mfa.gov.af/ایران",
+      "text": "ایران",
+      "code": "ir"
+    },
+    {
+      "url": "https://mfa.gov.af/پاکستان",
+      "text": "پاکستان",
+      "code": "pk"
+    },
+    {
+      "url": "https://mfa.gov.af/بنکلدیش",
+      "text": "بنګلدیش",
+      "code": "bd"
+    },
+    {
+      "url": "https://mfa.gov.af/ترکمنستان",
+      "text": "ترکمنستان",
+      "code": "tm"
+    },
+    {
+      "url": "https://mfa.gov.af/ترکیه",
+      "text": "ترکیه",
+      "code": "tr"
+    },
+    {
+      "url": "https://mfa.gov.af/چین",
+      "text": "چین",
+      "code": "cn"
+    },
+    {
+      "url": "https://mfa.gov.af/روسیه",
+      "text": "روسیه",
+      "code": "ru"
+    },
+    {
+      "url": "https://mfa.gov.af/page/47421/",
+      "text": "سعودي عربستان",
+      "code": "sa"
+    },
+    {
+      "url": "https://mfa.gov.af/عراق",
+      "text": "عراق",
+      "code": "iq"
+    },
+    {
+      "url": "https://mfa.gov.af/عمان",
+      "text": "عمان",
+      "code": "om"
+    },
+    {
+      "url": "https://mfa.gov.af/قزاقستان",
+      "text": "قزاقستان",
+      "code": "kz"
+    },
+    {
+      "url": "https://mfa.gov.af/قطر",
+      "text": "قطر",
+      "code": "qa"
+    },
+    {
+      "url": "https://mfa.gov.af/قرغزستان",
+      "text": "قرغیزستان",
+      "code": "kg"
+    },
+    {
+      "url": "https://mfa.gov.af/page/25777",
+      "text": "کویټ",
+      "code": "kw"
+    },
+    {
+      "url": "https://mfa.gov.af/مالیزیا",
+      "text": "ماليزيا",
+      "code": "my"
+    },
+    {
+      "url": "https://mfa.gov.af/page/25769/",
+      "text": "عربي متحده امارات",
+      "code": "ae"
+    },
+    {
+      "url": "https://mfa.gov.af/مصر",
+      "text": "مصر",
+      "code": "eg"
+    },
+    {
+      "url": "https://mfa.gov.af/هند",
+      "text": "هند",
+      "code": "in"
+    },
+    {
+      "url": "https://mfa.gov.af/المان",
+      "text": "المان",
+      "code": "de"
+    },
+    {
+      "url": "https://mfa.gov.af/بلغاریا",
+      "text": "بلغاریا",
+      "code": "bg"
+    },
+    {
+      "url": "https://mfa.gov.af/page/30469/",
+      "text": "چېک",
+      "code": "cz"
+    },
+    {
+      "url": "https://mfa.gov.af/هالنډ",
+      "text": "هالنډ",
+      "code": "nl"
+    },
+    {
+      "url": "https://mfa.gov.af/ناروې",
+      "text": "ناروې",
+      "code": "no"
+    }
+  ],
+  "stories": [
+    {
+      "url": "https://mfa.gov.af/60616/",
+      "text": "بهرنیو چارو وزیر سره د قطر سفیر لیدنه وکړه"
+    },
+    {
+      "url": "https://mfa.gov.af/60581/",
+      "text": "بهرنیو چارو وزیر سره د ملګرو ملتونو د سرمنشي مرستیالې ټیلیفوني خبرې وکړې"
+    },
+    {
+      "url": "https://mfa.gov.af/60368/",
+      "text": "بهرنیو چارو وزیر د ایکو سرمشریزې څنډه کې خپل عماني سیال سره وکتل"
+    }
+  ],
+  "statements": [
+    {
+      "url": "https://mfa.gov.af/61248/",
+      "text": "چین کې د زلزلې د تلفاتو په هکله د بهرنیو چارو وزارت د ویاند څرګندونې"
+    },
+    {
+      "url": "https://mfa.gov.af/60473/",
+      "text": "د ریکوډیک د برید په هکله د بلوچستان د اعلی وزیر د ادعاوو په اړه د ویاند څرګندونې"
+    },
+    {
+      "url": "https://mfa.gov.af/55016/",
+      "text": "درېيم هېواد ته د افغان کډوالو د احتمالي لېږد په اړه د بهرنیو چارو وزارت د ویاند څرګندونې"
+    }
+  ],
+  "map": "https://maps.app.goo.gl/iYqLRHDU4NF6Gh1J6"
+}

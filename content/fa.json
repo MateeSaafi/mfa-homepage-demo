@@ -1,0 +1,262 @@
+{
+  "site": "https://mfa.gov.af/fa/",
+  "links": {
+    "country": {
+      "url": "#",
+      "text": "افغانستان"
+    },
+    "background": {
+      "url": "https://mfa.gov.af/fa/پیشینه/",
+      "text": "پیشینه"
+    },
+    "state": {
+      "url": "https://mfa.gov.af/fa/امارت-اسلامی-افغانستان/",
+      "text": "امارت اسلامی افغانستان"
+    },
+    "policy": {
+      "url": "https://mfa.gov.af/fa/سیاست-خارجی/",
+      "text": "سیاست خارجی"
+    },
+    "emblem": {
+      "url": "https://mfa.gov.af/fa/بیرق-و-نشان/",
+      "text": "بیرق و نشان"
+    },
+    "invest": {
+      "url": "https://mfa.gov.af/fa/سرمایه-گذاری-در-افغانستان/",
+      "text": "سرمایه گذاری در افغانستان"
+    },
+    "holiday": {
+      "url": "https://mfa.gov.af/fa/page/26271/",
+      "text": "رخصتی‌های عمومی"
+    },
+    "ministry": {
+      "url": "#",
+      "text": "وزارت امور خارجه"
+    },
+    "history": {
+      "url": "https://mfa.gov.af/fa/page/32306/",
+      "text": "تاسيس و تاريخچه"
+    },
+    "minister": {
+      "url": "https://mfa.gov.af/fa/page/26652/",
+      "text": "وزیر امور خارجه"
+    },
+    "political": {
+      "url": "https://mfa.gov.af/fa/page/26635/",
+      "text": "معین سیاسی"
+    },
+    "finance": {
+      "url": "https://mfa.gov.af/fa/page/26300/",
+      "text": "معین مالی و اداری"
+    },
+    "missions": {
+      "url": "https://mfa.gov.af/fa/نمایندگی-های-افغانستان-در-خارج",
+      "text": "نمایندگی های افغانستان در خارج"
+    },
+    "structure": {
+      "url": "https://mfa.gov.af/fa/ساختار-اداری",
+      "text": "ساختار اداری وزارت"
+    },
+    "media": {
+      "url": "#",
+      "text": "دفترسخنگو"
+    },
+    "news": {
+      "url": "https://mfa.gov.af/fa/اخبار",
+      "text": "اخبار"
+    },
+    "statements": {
+      "url": "https://mfa.gov.af/fa/اعلامیه-های-مطبوعاتی",
+      "text": "اعلامیه ها"
+    },
+    "remarks": {
+      "url": "https://mfa.gov.af/fa/اظهارات-سخنګو",
+      "text": "اظهارات سخنگو"
+    },
+    "photos": {
+      "url": "https://mfa.gov.af/fa/گالری-عکس-ها",
+      "text": "گالری عکس"
+    },
+    "videos": {
+      "url": "https://mfa.gov.af/fa/گالری-ویدیو",
+      "text": "گالری ویدیو"
+    },
+    "magazine": {
+      "url": "https://mfa.gov.af/fa/مجلۀ-ستوری",
+      "text": "مجلۀ ستوری"
+    },
+    "accredit": {
+      "url": "https://mfa.gov.af/fa/ثبت-رسانه-ها-وخبرنگاران-خارجی",
+      "text": "ثبت رسانه ها وخبرنگاران خارجی"
+    },
+    "contact": {
+      "url": "https://mfa.gov.af/fa/تماس-باما",
+      "text": "تماس"
+    },
+    "info": {
+      "url": "https://mfa.gov.af/fa/دسترسی-به-اطلاعات",
+      "text": "دسترسی به اطلاعات"
+    }
+  },
+  "missions": [
+    {
+      "url": "https://mfa.gov.af/fa/آذربایجان",
+      "text": "آذربایجان",
+      "code": "az"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/ازبیکستان",
+      "text": "اوزبیکستان",
+      "code": "uz"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/page/28261/",
+      "text": "امارات متحده عربی",
+      "code": "ae"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/page/28151/",
+      "text": "اندونيزيا",
+      "code": "id"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/ایران-2",
+      "text": "ایران",
+      "code": "ir"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/page/28169/",
+      "text": "پاکستان",
+      "code": "pk"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/بنگلدیش",
+      "text": "بنگلدیش",
+      "code": "bd"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/ترکمنستان-2",
+      "text": "ترکمنستان",
+      "code": "tm"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/ترکیه-دری/",
+      "text": "ترکیه",
+      "code": "tr"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/چین-2",
+      "text": "چین",
+      "code": "cn"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/روسیه-2",
+      "text": "روسیه",
+      "code": "ru"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/سعودی-عربستان-دری",
+      "text": "عربستان سعودی",
+      "code": "sa"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/عراق-2",
+      "text": "عراق",
+      "code": "iq"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/page/28211/",
+      "text": "عمان",
+      "code": "om"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/قزاقستان-2",
+      "text": "قزاقستان",
+      "code": "kz"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/قطر-2",
+      "text": "قطر",
+      "code": "qa"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/قیرغیزستان",
+      "text": "قرغیزستان",
+      "code": "kg"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/page/28235",
+      "text": "کویت",
+      "code": "kw"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/مالیزیا-2",
+      "text": "ماليزيا",
+      "code": "my"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/مصر-2",
+      "text": "مصر",
+      "code": "eg"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/هندوستان",
+      "text": "هند",
+      "code": "in"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/page/30417",
+      "text": "المان",
+      "code": "de"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/بلغارستان",
+      "text": "بلغاریا",
+      "code": "bg"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/page/30475/",
+      "text": "چک",
+      "code": "cz"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/هالند",
+      "text": "هالند",
+      "code": "nl"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/سفارت-ناروی-دری",
+      "text": "ناروی",
+      "code": "no"
+    }
+  ],
+  "stories": [
+    {
+      "url": "https://mfa.gov.af/fa/60620/",
+      "text": "سفیر قطر با وزیر امور خارجه ملاقات نمود"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/60583/",
+      "text": "معاون سرمنشی سازمان ملل متحد با وزیر امور خارجه صحبت تلفونی کرد"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/60374/",
+      "text": "وزیر امور خارجه با همتای عمانی خود در حاشیهٔ نشست سران ایکو دیدار نمود"
+    }
+  ],
+  "statements": [
+    {
+      "url": "https://mfa.gov.af/fa/61250/",
+      "text": "اظهارات سخنگوی وزارت امور خارجه در مورد تلفات زلزله در چین"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/60475/",
+      "text": "اظهارات سخنگو در رابطه به ادعاهای وزیر اعلای بلوچستان در مورد حملهٔ ریکودیک"
+    },
+    {
+      "url": "https://mfa.gov.af/fa/55914/",
+      "text": "اظهارات سخنگوی وزارت امور خارجه در مورد انتقال احتمالی مهاجرین افغان به کشور سوم"
+    }
+  ],
+  "map": "https://maps.app.goo.gl/iYqLRHDU4NF6Gh1J6"
+}

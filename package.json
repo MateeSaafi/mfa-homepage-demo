@@ -1,0 +1,29 @@
+{
+  "name": "mfa-homepage-demo",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Multilingual Afghanistan MFA homepage design demo",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/headers.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "node scripts/check.mjs",
+    "test": "npm run typecheck && npm run check"
+  },
+  "dependencies": {
+    "lucide-react": "1.95.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "postcss": "8.5.35",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}

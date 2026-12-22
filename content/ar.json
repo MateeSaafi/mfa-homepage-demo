@@ -1,0 +1,262 @@
+{
+  "site": "https://mfa.gov.af/ar/",
+  "links": {
+    "country": {
+      "url": "#",
+      "text": "أفغانستان"
+    },
+    "background": {
+      "url": "https://mfa.gov.af/ar/الخلفية-التاريخية/",
+      "text": "الخلفية التاريخية"
+    },
+    "state": {
+      "url": "https://mfa.gov.af/ar/امارة-افغانستان-الاسلامیة/",
+      "text": "إمارة أفغانستان الإسلامية"
+    },
+    "policy": {
+      "url": "https://mfa.gov.af/ar/السياسة-الخارجية/",
+      "text": "السياسة الخارجية"
+    },
+    "emblem": {
+      "url": "https://mfa.gov.af/ar/العلم-والشعار/",
+      "text": "العلم والشعار"
+    },
+    "invest": {
+      "url": "https://mfa.gov.af/ar/الاستثمار-في-أفغانستان/",
+      "text": "الاستثمار في أفغانستان"
+    },
+    "holiday": {
+      "url": "https://mfa.gov.af/ar/page/29654",
+      "text": "العطل الرسمية"
+    },
+    "ministry": {
+      "url": "#",
+      "text": "الوزارة"
+    },
+    "history": {
+      "url": "https://mfa.gov.af/ar/page/34813/",
+      "text": "نبذة عن الوزارة"
+    },
+    "minister": {
+      "url": "https://mfa.gov.af/ar/page/29264/",
+      "text": "وزير الخارجية"
+    },
+    "political": {
+      "url": "https://mfa.gov.af/ar/page/29305/",
+      "text": "نائب الوزير للشؤون السياسية"
+    },
+    "finance": {
+      "url": "https://mfa.gov.af/ar/page/29324/",
+      "text": "نائب الوزير للشؤون المالية والإدارية"
+    },
+    "missions": {
+      "url": "https://mfa.gov.af/ar/بعثات-أفغانستان-في-الخارج",
+      "text": "بعثات أفغانستان في الخارج"
+    },
+    "structure": {
+      "url": "https://mfa.gov.af/ar/الهيكل-التنظيمي",
+      "text": "الهيكل التنظيمي"
+    },
+    "media": {
+      "url": "#",
+      "text": "مكتب المتحدث الرسمي"
+    },
+    "news": {
+      "url": "https://mfa.gov.af/ar/أخبار",
+      "text": "أخبار"
+    },
+    "statements": {
+      "url": "https://mfa.gov.af/ar/تصريحات-صحفية",
+      "text": "بيانات"
+    },
+    "remarks": {
+      "url": "https://mfa.gov.af/ar/بيانات-المتحدث-الرسمي",
+      "text": "تصريحات المتحدث الرسمي"
+    },
+    "photos": {
+      "url": "https://mfa.gov.af/ar/صور",
+      "text": "صور"
+    },
+    "videos": {
+      "url": "https://mfa.gov.af/ar/فيديو",
+      "text": "فيديو"
+    },
+    "magazine": {
+      "url": "https://mfa.gov.af/ar/مجلة-ستوري",
+      "text": "مجلة ستوري"
+    },
+    "accredit": {
+      "url": "https://mfa.gov.af/ar/الإعلام-الأجنبي-والتصريح-الإعلامي",
+      "text": "الإعلام الأجنبي والتصريح الإعلامي"
+    },
+    "contact": {
+      "url": "https://mfa.gov.af/ar/اتصل-بنا",
+      "text": "اتصل بنا"
+    },
+    "info": {
+      "url": "https://mfa.gov.af/ar/معلومات-التواصل",
+      "text": "معلومات التواصل"
+    }
+  },
+  "missions": [
+    {
+      "url": "https://mfa.gov.af/ar/أذربيجان-عربي",
+      "text": "أذربيجان",
+      "code": "az"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/أوزبكستان",
+      "text": "أوزبكستان",
+      "code": "uz"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/إندونيسيا",
+      "text": "إندونيسيا",
+      "code": "id"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/إيران",
+      "text": "إيران",
+      "code": "ir"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/page/29744/",
+      "text": "باكستان",
+      "code": "pk"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/بنغلاديش",
+      "text": "بنغلاديش",
+      "code": "bd"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/تركمانستان",
+      "text": "تركمانستان",
+      "code": "tm"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/ترکیه-عربی",
+      "text": "تركيا",
+      "code": "tr"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/الصين",
+      "text": "الصين",
+      "code": "cn"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/روسيا-الاتحادية",
+      "text": "روسيا",
+      "code": "ru"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/page/47462",
+      "text": "السعودية",
+      "code": "sa"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/العراق",
+      "text": "العراق",
+      "code": "iq"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/page/29818",
+      "text": "الكويت",
+      "code": "kw"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/page/29781",
+      "text": "عمان",
+      "code": "om"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/page/29803/",
+      "text": "كازاخستان",
+      "code": "kz"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/قطر-3",
+      "text": "قطر",
+      "code": "qa"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/قرغيزستان",
+      "text": "قرغيزستان",
+      "code": "kg"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/ماليزيا",
+      "text": "ماليزيا",
+      "code": "my"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/الإمارات-العربية-المتحدة",
+      "text": "الإمارات العربية المتحدة",
+      "code": "ae"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/مصر-3",
+      "text": "مصر",
+      "code": "eg"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/الهند",
+      "text": "الهند",
+      "code": "in"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/المان-عربی",
+      "text": "ألمانيا",
+      "code": "de"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/بلغاریا-عربی",
+      "text": "بلغاريا",
+      "code": "bg"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/جمهورية-التشيك",
+      "text": "التشيك",
+      "code": "cz"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/هولندا",
+      "text": "هولندا",
+      "code": "nl"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/النرویج",
+      "text": "النرویج",
+      "code": "no"
+    }
+  ],
+  "stories": [
+    {
+      "url": "https://mfa.gov.af/ar/60622/",
+      "text": "وزیر الخارجیة یستقبل سفير قطر"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/60587/",
+      "text": "وزير الخارجية يتلقى اتصالا هاتفيا من وكيلة الأمين العام للأمم المتحدة"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/60378/",
+      "text": "وزير الخارجية يلتقي نظيره العماني على هامش قمة إيكو"
+    }
+  ],
+  "statements": [
+    {
+      "url": "https://mfa.gov.af/ar/61253/",
+      "text": "تصريحات المتحدّث بشأن ضحايا الزلزال في الصين"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/60477/",
+      "text": "تصريحات المتحدث بشأن ادعاءات الوزیر الأعلی لإقليم بلوشستان حول الهجوم ريكوديك"
+    },
+    {
+      "url": "https://mfa.gov.af/ar/55920/",
+      "text": "تصريحات المتحدث باسم وزارة الخارجية بشأن النقل المحتمل للاجئين الأفغان إلى دولة ثالثة"
+    }
+  ],
+  "map": "https://maps.app.goo.gl/iYqLRHDU4NF6Gh1J6"
+}

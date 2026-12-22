@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" fill="none">
+  <title>Storai Palace in Kabul</title>
+  <defs>
+    <g id="poplar">
+      <path d="M0 10Q-3 0-6-40C-35-48-23-100-12-143L0-179C3-168 12-131 17-119 27-79 25-39 5-40L2 10Z" fill="#428878"/>
+      <path d="M0-179C4-150 8-143 14-108 19-72 11-53 0-40Z" fill="#6fad8f"/>
+      <path d="M1 10 0-134M0-68-12-89M0-83 12-105" stroke="#215f56" stroke-width="3"/>
+    </g>
+    <g id="pine">
+      <path d="M0 0V-100" stroke="#174d47" stroke-width="4"/>
+      <path d="M0-145-14-101-9-104-26-70-16-73-36-34-24-38-41-15Q-20-11 0-13 19-10 39-17L20-43 34-40 14-77 23-73 9-103 14-100Z" fill="#196458"/>
+      <path d="M0-143 15-98 9-102 22-72 13-77 32-40 16-49 36-18Q17-17 3-29L0-72 0-120Z" fill="#37816a"/>
+    </g>
+    <path id="bird" d="M0 0Q13-2 19 7Q24-5 38-7Q25-1 20 12L17 12Q11 4 0 0Z" fill="#286158"/>
+    <g id="window">
+      <path fill="#f8e4b2" d="M0 6 6 0H30L36 6V73H0Z"/>
+      <path fill="#267169" d="M4 8 9 4H27L32 8V70H4Z"/>
+      <path fill="#104d47" d="M4 8 9 4H27L32 8V70H25V13H4Z"/>
+      <path d="M4 23H32M4 47H32M18 4V70M4 8 18 23 32 8" stroke="#b3cfa7" stroke-width="2"/>
+      <path d="M-4 72H40V77H-4Z" fill="#ffe9b6"/>
+      <path d="M0 77H36L31 81H0Z" fill="#ae6d38"/>
+    </g>
+    <g id="attic">
+      <path d="M0 0H21V18H0Z" fill="#ffe7ad"/>
+      <path d="M3 2H18V15H3Z" fill="#185f54"/>
+      <path d="M3 12 10 4 18 12M10 4V15" stroke="#a4c8a3" stroke-width="1.35"/>
+    </g>
+    <g id="tower">
+      <path d="M-54 1V-145L-33-165H33L54-145V1Z" fill="#d69044"/>
+      <path d="M-34-164H34V1H-34Z" fill="#f2be6a"/>
+      <path d="M34-164 54-145V1H34Z" fill="#be7538"/>
+      <path d="M-57-150-36-168H36L57-150 52-145H-52Z" fill="#f8d587"/>
+      <path d="M-55-147H54V-140H-55Z" fill="#a25e34"/>
+      <path d="M-56-145H56" stroke="#77472b" stroke-width="2"/>
+      <path d="M-57-92H57V-86H-57Z" fill="#fce1a2"/>
+      <path d="M-54-86H54V-82H-54Z" fill="#ac6334"/>
+      <path d="M-54-79H54" stroke="#f7d485" stroke-width="2"/>
+      <path d="M-58-14H58V0H-58Z" fill="#b57a45"/>
+      <path d="M-58-17H58V-11H-58Z" fill="#ffe0a0"/>
+      <path d="M-50-139H-43V-94H-50ZM-50-77H-43V-18H-50ZM24-139H29V-94H24Z" fill="#ffe0a0"/>
+      <use href="#window" transform="translate(-18 -131) scale(1 .46)"/>
+      <use href="#attic" transform="translate(-14 -62) scale(1.3)"/>
+      <path fill="#c27d41" d="M-50-161V-210H50V-161Z"/>
+      <path fill="#efb65b" d="M-33-164V-210H33V-164Z"/>
+      <path d="M-49-175H50M-50-199H50" stroke="#ffe2a1" stroke-width="3"/>
+      <path d="M-52-203H52V-198H-52Z" fill="#995731"/>
+      <use href="#attic" transform="translate(-10 -196)"/>
+      <use href="#attic" transform="translate(-44 -196) scale(.6 1)"/>
+      <use href="#attic" transform="translate(32 -196) scale(.6 1)"/>
+      <path d="M-61-210Q-55-245 0-257Q56-243 61-210Z" fill="#124e4d"/>
+      <path d="M-52-210Q-46-246 0-257Q-26-240-25-210ZM-20-210Q-15-244 0-257Q17-242 20-210Z" fill="#358575"/>
+      <path d="M0-257Q35-235 38-210H24Q21-241 0-257" fill="#226962"/>
+      <path d="M-60-210Q-51-244 0-257Q52-243 61-210M0-257Q-23-236-25-210M0-257Q23-236 25-210M0-257V-210" stroke="#f2cf84" stroke-width="2.2"/>
+      <path d="M-63-213H63V-207H-63Z" fill="#f8de9a"/>
+      <path d="M-58-207H58V-203H-58Z" fill="#12534a"/>
+      <path d="M0-277V-254" stroke="#174e49" stroke-width="3"/>
+      <circle cy="-264" r="4.5" fill="#d39c48"/>
+      <path d="M-10-255Q0-262 10-255" stroke="#16554a" stroke-width="4"/>
+    </g>
+    <g id="bay">
+      <path d="M0 0H81V113H0Z" fill="#985932"/>
+      <path d="M10 27Q40-5 71 27V110H10Z" fill="#78432a"/>
+      <use href="#window" transform="translate(22 25) scale(1 1.06)"/>
+      <path d="M0 115V30Q40-17 81 30V115H76V36Q40-8 5 36V115Z" fill="#275e52"/>
+      <path d="M0 42V0H81V42Q76 27 69 23Q40 3 12 23Q4 28 0 42Z" fill="#efbc68"/>
+      <path d="M0 31Q40-14 81 31M1 42Q40-9 80 42" stroke="#f9d991" stroke-width="3"/>
+      <path d="M0 40Q6 11 40 11T81 40" stroke="#164f45" stroke-width="4"/>
+      <path d="M5 25V10H18ZM76 25V10H63Z" fill="#407665"/>
+    </g>
+    <g id="column">
+      <path d="M-5 39H5V108H-5Z" fill="#195c52"/>
+      <path d="M-4 40H0V108H-4Z" fill="#56a289"/>
+      <path d="M-8 34H8V40H-8ZM-7 105H7V112H-7Z" fill="#fbd995"/>
+      <path d="M-10 110H10V116H-10ZM-10 30H10V35H-10Z" fill="#1c5146"/>
+    </g>
+    <pattern id="bricks" width="20" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H20M0 6H20M10 6V12M0 0V6" stroke="#804e24" opacity=".24"/></pattern>
+    <pattern id="frieze" width="12" height="10" patternUnits="userSpaceOnUse"><path d="m0 5 6-5 6 5-6 5Z" fill="#ffda87"/><circle cx="6" cy="5" r="2" fill="#b07635"/></pattern>
+  </defs>
+  <!-- Kabul valley -->
+  <circle cx="345" cy="166" r="90" fill="#ffda87"/>
+  <path d="M81 191H281Q284 181 264 178Q252 160 217 171Q193 153 172 166Q151 149 121 181Z M461 96H649Q634 85 603 89Q595 75 577 78Q552 48 515 78Q483 70 461 96Z M725 142H876Q854 132 839 136Q824 118 802 128Q771 99 750 132Z" fill="#fff" opacity=".84"/>
+  <use href="#bird" x="221" y="111"/><use href="#bird" transform="translate(267 86) scale(.65)"/><use href="#bird" transform="translate(183 141) scale(.55)"/>
+  <path fill="#c4e3dc" d="M0 450 133 320 182 305 241 254 265 264 339 194 377 232 410 219 484 269 632 203 670 216 719 183 737 187 820 113 866 148 900 132V450H0Z"/>
+  <path fill="#96cbbd" d="m87 398 140-104 14-40 24 10 74-70-37 74 24-11-19 61 102-64 56 31 109-56 103 18 42-64-14 60 115-130-26 68 34-21-44 75 116-103V450H87Z"/>
+  <path fill="#f7fcf8" d="m270 259 69-65 38 38-33-13-17 21 1-17-21 17 10-20Zm481-82 69-64 46 35-43-17-12 19 1-14-24 23 5-14Z"/>
+  <path d="m0 450 80-50 103-40 89-60 101 23 68-44 111 29 176-32 90-64 82-36v274Z" fill="#77b59f"/>
+  <path d="m63 450 49-41 110-32 34-24 68-20 88 19 116-39 95 31 112-50 80-5 85-67v228Z" fill="#579c84"/>
+  <use href="#poplar" transform="translate(268 411) scale(.85)"/>
+  <use href="#pine" transform="translate(196 437) scale(.72)"/>
+  <use href="#poplar" transform="translate(308 411) scale(1.1)"/>
+  <use href="#pine" transform="translate(236 427) scale(.9)"/>
+  <use href="#poplar" transform="translate(800 410) scale(1.15)"/>
+  <use href="#pine" transform="translate(859 418) scale(1.6)"/>
+  <use href="#poplar" transform="translate(754 411) scale(1.33)"/>
+  <!-- Front elevation, paired turrets and four-bay entrance -->
+  <g transform="translate(523 416)">
+    <path fill="#c88846" d="M-218 0V-158L-141-183V0H-218ZM141 0V-183L218-158V0Z"/>
+    <path fill="#e9ac55" d="M-150-169 0-236 150-169V0H-150Z"/>
+    <path fill="url(#bricks)" d="M-150-169 0-236 150-169V0H-150Z"/>
+    <path d="M-150-170 0-239 150-170" stroke="#1b5c50" stroke-width="8"/>
+    <path d="M-150-167 0-235 150-167M-150-156H150M-150-138H150" stroke="#ffde94" stroke-width="5"/>
+    <path d="M-114-170 0-221 114-170Z" stroke="#c38337" stroke-width="3"/>
+    <circle cy="-190" r="14" fill="#ffda88"/><circle cy="-190" r="10" fill="#316957"/>
+    <path d="M-9-190H9M0-199V-181M-7-197 7-183M7-197-7-183" stroke="#a8c59c" stroke-width="1.6"/>
+    <use href="#tower" x="-146"/><use href="#tower" x="146"/>
+    <path fill="#e5a34b" d="M-80-154H80V-117H-80Z"/>
+    <use href="#attic" x="-62" y="-145"/><use href="#attic" x="-10" y="-145"/><use href="#attic" x="41" y="-145"/>
+    <g transform="translate(-162 -117)">
+      <use href="#bay"/><use href="#bay" x="81"/><use href="#bay" x="162"/><use href="#bay" x="243"/>
+      <use href="#column"/><use href="#column" x="81"/><use href="#column" x="162"/><use href="#column" x="243"/><use href="#column" x="324"/>
+      <path d="M-7 0V-14H331V0Z" fill="#955c35"/>
+      <path fill="#175d50" d="M-13-12Q40-49 81-20Q121-48 162-20Q202-48 243-20Q284-49 337-12Z"/>
+      <path d="M-13-13Q38-50 81-21Q121-49 162-21Q202-49 243-21Q286-50 337-13" stroke="#ffdf92" stroke-width="4"/>
+      <path d="M-9-10H333V0H-9Z" fill="url(#frieze)"/>
+      <path d="M-13-12H337M-9 1H333" stroke="#114d46" stroke-width="4"/>
+    </g>
+    <path d="M-225-2H225V12H-225Z" fill="#9d6d45"/>
+    <path d="M-180 0H180M-191 6H191M-204 12H204" stroke="#f4d49a" stroke-width="4"/>
+  </g>
+  <path fill="#2b745e" d="M0 450Q49 436 126 427Q134 403 169 416Q176 372 216 388Q253 344 299 378Q344 372 377 427L422 450ZM608 450Q658 408 704 419Q710 358 762 366Q814 338 838 370Q892 329 900 334V450Z"/>
+  <use href="#pine" transform="translate(776 434) scale(1.35)"/>
+  <use href="#pine" transform="translate(293 432) scale(.94)"/>
+  <use href="#pine" transform="translate(891 448) scale(1.9)"/>
+  <path fill="#124e45" d="M0 450Q60 447 111 437Q155 409 193 429Q204 394 235 416Q268 388 300 407Q324 395 348 435L438 450ZM622 450Q646 421 687 429Q701 398 741 407Q763 379 799 401Q818 365 857 386Q863 367 900 362V450Z"/>
+  <path d="M337 450 374 430H677L717 450Z" fill="#e8c78e"/>
+  <path d="M322 450 346 439H708L731 450Z" fill="#f7e2b2"/>
+</svg>
