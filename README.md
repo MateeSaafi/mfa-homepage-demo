@@ -4,7 +4,7 @@
 
 An independent design and engineering project by [Matee Saafi](https://github.com/MateeSaafi). The homepage helps people find visa requirements, passport information and the right Afghan mission abroad, even on slower connections.
 
-[![Illustration of Storai Palace at dusk in Kabul, Afghanistan · Unofficial redesign](public/media/storai-dusk-en.jpg)](https://mfa-homepage-demo.vercel.app/)
+[![Illustration of Storai Palace in Kabul with the words Unofficial design demo](public/media/kabul-share.png)](https://mfa-homepage-demo.vercel.app/)
 
 > This is an unofficial prototype. The ministry has no affiliation with this project. Content comes from a December 2026 snapshot. For current information, visit the [official ministry website](https://mfa.gov.af/en/). Applications and document verification take place on the [official e-consulate](https://econsulate.mfa.gov.af/).
 
@@ -71,6 +71,5 @@ The live project publishes only `out/` to Vercel. The build writes `out/vercel.j
 
 - [Ministry of Foreign Affairs](https://mfa.gov.af/en/), [foreign missions](https://mfa.gov.af/en/page/27115/) and [e-consulate](https://econsulate.mfa.gov.af/) for public information, the emblem and official links.
 - [Storai Palace](https://mfa.gov.af/en/page/32680/) for the gallery photographs and architectural reference. Article photos are attributed through the source URLs in [news.json](content/news.json). Rights remain with their respective owners.
-- Each language has its own 1200 × 630 JPEG for WhatsApp and social previews. The dusk illustration was generated with OpenAI ImageGen using the [palace photograph](public/media/storai.webp) as a reference. The lettering uses Source Serif 4, Noto Naskh Arabic, Public Sans and Vazirmatn.
 - The original SVG landscape depicts Storai Palace. The decorative dotted map uses [Natural Earth public-domain land data](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/).
 - [Public Sans, Vazirmatn and Lucide license notices](public/licenses.txt).

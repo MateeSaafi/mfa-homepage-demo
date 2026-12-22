@@ -130,7 +130,7 @@ function checkPreview(html, lang, route, check) {
   const meta = (name) =>
     entries.find((e) => (e.property ?? e.name) === name)?.content;
   const base = "https://mfa-homepage-demo.vercel.app";
-  const path = `/media/storai-dusk-${lang}.jpg`;
+  const path = "/media/kabul-share.png";
   check(Buffer.byteLength(head) < 300_000, "Oversized document head");
   check(
     meta("og:title")?.includes(preview[lang]),
@@ -148,7 +148,7 @@ function checkPreview(html, lang, route, check) {
   check(
     meta("og:image:width") === "1200" &&
       meta("og:image:height") === "630" &&
-      meta("og:image:type") === "image/jpeg" &&
+      meta("og:image:type") === "image/png" &&
       meta("og:image:alt")?.trim(),
     "Incomplete image metadata",
   );

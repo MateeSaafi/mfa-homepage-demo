@@ -19,11 +19,11 @@ export async function generateMetadata(props: Route): Promise<Metadata> {
     t = ui[code];
   const title = `${t.title} · ${t.preview}`;
   const image = {
-    url: `/media/storai-dusk-${code}.jpg`,
-    type: "image/jpeg",
+    url: "/media/kabul-share.png",
+    type: "image/png",
     width: 1200,
     height: 630,
-    alt: t.shareAlt,
+    alt: `${t.title} · ${t.preview} · ${t.palace}`,
   };
   return {
     metadataBase: new URL("https://mfa-homepage-demo.vercel.app"),
