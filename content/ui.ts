@@ -12,6 +12,10 @@ export const ui = {
     menu: "Menu",
     home: "Home",
     title: "Ministry of Foreign Affairs",
+    share:
+      "Explore Afghanistan’s consular services and find an embassy in four languages.",
+    shareAlt:
+      "An illustration of Storai Palace at dusk beneath the mountains of Kabul.",
     state: "Islamic Emirate of Afghanistan",
     ministry: "Ministry",
     service: "Consular services",
@@ -58,6 +62,8 @@ export const ui = {
     menu: "فهرست",
     home: "صفحهٔ اصلی",
     title: "وزارت امور خارجه",
+    share: "خدمات قونسلی و نمایندگی‌های افغانستان را به چهار زبان جستجو کنید.",
+    shareAlt: "تصویر قصر ستوری در هنگام غروب با کوه‌های کابل در پس‌زمینه.",
     state: "امارت اسلامی افغانستان",
     ministry: "دربارهٔ وزارت",
     service: "خدمات قونسلی",
@@ -104,6 +110,9 @@ export const ui = {
     menu: "غورنۍ",
     home: "کورپاڼه",
     title: "د بهرنیو چارو وزارت",
+    share: "د افغانستان قونسلي خدمتونه او سفارتونه په څلورو ژبو ولټوئ.",
+    shareAlt:
+      "د لمر لوېدو پر مهال د کابل د غرونو په لمن کې د ستوري ماڼۍ انځور.",
     state: "د افغانستان اسلامي امارت",
     ministry: "د وزارت په اړه",
     service: "قونسلي خدمتونه",
@@ -150,6 +159,8 @@ export const ui = {
     menu: "القائمة",
     home: "الرئيسية",
     title: "وزارة الخارجية",
+    share: "تصفّح الخدمات القنصلية وابحث عن سفارات أفغانستان بأربع لغات.",
+    shareAlt: "رسم لقصر ستوري وقت الغروب وخلفه جبال كابل.",
     state: "إمارة أفغانستان الإسلامية",
     ministry: "الوزارة",
     service: "الخدمات القنصلية",

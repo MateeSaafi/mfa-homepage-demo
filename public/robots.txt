@@ -1,2 +1,7 @@
+# Let messaging clients fetch the static link previews.
+User-agent: WhatsApp
+User-agent: facebookexternalhit
+Allow: /
+
 User-agent: *
 Disallow: /

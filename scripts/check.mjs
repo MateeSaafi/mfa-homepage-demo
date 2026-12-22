@@ -123,6 +123,40 @@ function checkControls(markup, missions, check) {
   );
 }
 
+// Link preview clients parse the static head without running JavaScript.
+function checkPreview(html, lang, route, check) {
+  const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] ?? "";
+  const entries = tags(head);
+  const meta = (name) =>
+    entries.find((e) => (e.property ?? e.name) === name)?.content;
+  const base = "https://mfa-homepage-demo.vercel.app";
+  const path = `/media/storai-dusk-${lang}.jpg`;
+  check(Buffer.byteLength(head) < 300_000, "Oversized document head");
+  check(
+    meta("og:title")?.includes(preview[lang]),
+    "Missing demo label on social preview",
+  );
+  check(
+    meta("og:description")?.trim() && meta("og:description").length <= 80,
+    "Check preview summary",
+  );
+  check(meta("og:url") === base + route, "Incorrect language URL in preview");
+  check(
+    meta("og:image") === base + path && meta("twitter:image") === base + path,
+    "Incorrect social preview image",
+  );
+  check(
+    meta("og:image:width") === "1200" &&
+      meta("og:image:height") === "630" &&
+      meta("og:image:type") === "image/jpeg" &&
+      meta("og:image:alt")?.trim(),
+    "Incomplete image metadata",
+  );
+  const file = new URL("../out" + path, import.meta.url);
+  const size = statSync(file, { throwIfNoEntry: false })?.size;
+  check(size && size < 600_000, "Missing or oversized WhatsApp preview");
+}
+
 for (const lang of Object.keys(preview)) {
   const route = lang === "en" ? "/" : "/" + lang + "/";
   const check = (ok, message) => {
@@ -148,6 +182,7 @@ for (const lang of Object.keys(preview)) {
   }
 
   const html = read("out" + route + "index.html");
+  checkPreview(html, lang, route, check);
   const markup = documentMarkup(html, check);
   checkControls(markup, data.missions, check);
   const elements = tags(markup);

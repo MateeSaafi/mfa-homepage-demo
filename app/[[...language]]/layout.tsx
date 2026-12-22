@@ -18,12 +18,20 @@ export async function generateMetadata(props: Route): Promise<Metadata> {
   const code = await getLanguage(props),
     t = ui[code];
   const title = `${t.title} · ${t.preview}`;
+  const image = {
+    url: `/media/storai-dusk-${code}.jpg`,
+    type: "image/jpeg",
+    width: 1200,
+    height: 630,
+    alt: t.shareAlt,
+  };
   return {
     metadataBase: new URL("https://mfa-homepage-demo.vercel.app"),
     title,
     description: t.meta,
     robots: { index: false, follow: false, nocache: true, noarchive: true },
     alternates: {
+      canonical: route(code),
       languages: Object.fromEntries(
         localeCodes.map((k) => [langTag(k), route(k)]),
       ),
@@ -32,16 +40,15 @@ export async function generateMetadata(props: Route): Promise<Metadata> {
     openGraph: {
       type: "website",
       title,
-      description: t.meta,
+      description: t.share,
       url: route(code),
-      images: [
-        {
-          url: "/media/kabul-share.png",
-          width: 1200,
-          height: 630,
-          alt: t.palace,
-        },
-      ],
+      images: [image],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: t.share,
+      images: [image],
     },
   };
 }
